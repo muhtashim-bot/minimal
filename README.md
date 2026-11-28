@@ -4,9 +4,9 @@ A full rebuild of ifarmer.asia. The homepage is a realistic 3D fly-through of a 
 
 ## Site versions
 
-| Branch | Link | What it is |
+| Where | Link | What it is |
 | --- | --- | --- |
-| `minimal` | ifarmer-minimal.vercel.app | Photo-led, minimal homepage: one idea per screen, iFarmer's own photos and still app screens, no motion except what the visitor does (`src/app/page.tsx`, `src/components/AppShowcase.tsx`) |
+| `minimal` (this repo, [muhtashim-bot/minimal](https://github.com/muhtashim-bot/minimal), branch `main`) | ifarmer-minimal.vercel.app | Photo-led, minimal homepage: one idea per screen, iFarmer's own photos and still app screens, no motion except what the visitor does (`src/app/page.tsx`, `src/components/AppShowcase.tsx`) |
 | `main`, `video` | ifarmer-video.vercel.app | Round service wheel and a scroll-pinned video story |
 | `loop` | ifarmer-loop.vercel.app | Glass-pipe loop of service stations on flat farmland, turning slowly |
 | `flow` | ifarmer-flow.vercel.app | Village map with the farmer at its centre |
